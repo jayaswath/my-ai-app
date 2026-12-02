@@ -13,7 +13,7 @@ if not api_key:
 client = Groq(api_key=api_key)
 
 MODEL = "openai/gpt-oss-120b"
-TTL = 5  # seconds an answer stays fresh          # NEW
+TTL = 5  # seconds an answer stays fresh TTL(Time To Live)         # NEW
 cache = {}
 
 
